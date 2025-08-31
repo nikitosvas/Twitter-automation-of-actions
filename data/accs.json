@@ -1,0 +1,20 @@
+{
+  "profiles": [
+    {
+      "id": "...",
+      "name": "Abuz 1",
+      "wallet_password": "...",
+      "twitter_page": "...",
+      "twitter_token": "...",
+      "discord_token": "....."
+     },
+   {
+    "id": "...",
+    "name": "Abuz 2",
+    "wallet_password": "...",
+    "twitter_page": "....",
+    "twitter_token": "......",
+    "discord_token": "...."
+   }
+  ]
+}
